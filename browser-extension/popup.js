@@ -6,6 +6,7 @@ import {
   exportBlockReason,
   formatCookieExport,
   missingCritical,
+  missingOriginPermissions,
 } from './cookie-export.js';
 
 const titleEl = document.getElementById('title');
@@ -82,6 +83,17 @@ async function refresh(banks) {
     hintEl.textContent = [hintEl.textContent, partialAccessHint(failedOrigins)]
       .filter(Boolean)
       .join(' ');
+  }
+
+  const missingAccess = await missingOriginPermissions(browserApi, bank);
+  if (missingAccess.length > 0) {
+    setStatus(
+      `Zugriff fehlt: ${missingAccess.join(', ')}`,
+      'error',
+    );
+    hintEl.textContent = 'In den Einstellungen der Extension die Websites als „Erlauben“ markieren (nicht „Fragen“). Danach Popup neu öffnen.';
+    copyBtn.disabled = false;
+    return;
   }
 
   // Fehlende Cookies blockieren den Export nicht: Kopiert wird immer der

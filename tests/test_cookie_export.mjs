@@ -12,6 +12,7 @@ import {
   exportBlockReason,
   formatCookieExport,
   missingCritical,
+  missingOriginPermissions,
 } from '../browser-extension/cookie-export.js';
 import {
   collectCookies as collectSafariCookies,
@@ -293,6 +294,33 @@ await collectSafariCookies(
 assert.ok(
   safariCookieQueries.some((query) => query.domain === 'bankofamerica.com'),
   'safariCookies.queriesParentDomain',
+);
+
+// Fehlende Freigabe für die Parent-Domain wird erkannt (Safari: "Fragen" statt "Erlauben").
+const fidelityBank = banks.fidelity;
+const grantedOrigins = new Set(fidelityBank.origins.filter((origin) => origin !== 'https://fidelity.com'));
+const permissionApi = {
+  permissions: {
+    contains: async ({ origins }) => origins.every((pattern) => grantedOrigins.has(pattern.replace(/\/\*$/, ''))),
+  },
+};
+assert.deepEqual(
+  await missingOriginPermissions(permissionApi, fidelityBank),
+  ['https://fidelity.com'],
+  'permissions.missingParentDomain',
+);
+assert.deepEqual(
+  await missingOriginPermissions(
+    { permissions: { contains: async () => true } },
+    fidelityBank,
+  ),
+  [],
+  'permissions.allGranted',
+);
+await assert.rejects(
+  () => missingOriginPermissions({}, fidelityBank),
+  /permissions\.contains fehlt/,
+  'permissions.apiMissingIsError',
 );
 
 console.log('ALL COOKIE EXPORT JS TESTS PASSED');

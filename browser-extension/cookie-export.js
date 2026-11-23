@@ -89,6 +89,29 @@ export function missingCritical(cookies, bank) {
   );
 }
 
+/**
+ * Liefert die Origins der Bank, für die der Browser keinen Zugriff freigegeben hat.
+ * Ohne Freigabe liefert cookies.getAll still eine unvollständige Liste (z. B. ohne
+ * Parent-Domain-Cookies wie `.fidelity.com`), deshalb wird die Freigabe explizit geprüft.
+ *
+ * @param {import('./config.js').browserApi} api
+ * @param {BankConfig} bank
+ * @returns {Promise<string[]>}
+ */
+export async function missingOriginPermissions(api, bank) {
+  if (typeof api.permissions?.contains !== 'function') {
+    throw new Error('Browser-API permissions.contains fehlt, Zugriff kann nicht geprüft werden.');
+  }
+  const missing = [];
+  for (const origin of bank.origins) {
+    const granted = await api.permissions.contains({ origins: [`${origin}/*`] });
+    if (!granted) {
+      missing.push(origin);
+    }
+  }
+  return missing;
+}
+
 /** @typedef {'permission' | 'empty' | 'partial'} ExportBlockReason */
 
 /**

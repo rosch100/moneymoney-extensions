@@ -6,7 +6,8 @@
       "https://digital.fidelity.com",
       "https://login.fidelity.com",
       "https://www.fidelity.com",
-      "https://ecaap.fidelity.com"
+      "https://ecaap.fidelity.com",
+      "https://fidelity.com"
     ],
     "session_host": "digital.fidelity.com",
     "critical": ["ATC", "_abck"],
