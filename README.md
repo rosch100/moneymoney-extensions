@@ -126,6 +126,12 @@ Danach Chrome/Firefox neu laden bzw. Safari per Xcode Run.
 
 CI: [`.github/workflows/ci.yml`](.github/workflows/ci.yml)
 
+## Buy me a coffee
+
+Gefällt dir dieser Hub? Dann lade mich gerne auf einen Kaffee ein! ☕ Deine Unterstützung hilft mir dabei, weiter an coolen Features zu arbeiten.
+
+[![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=rosch100&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/rosch100)
+
 ## Lizenz
 
 MIT
