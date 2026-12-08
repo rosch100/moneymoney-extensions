@@ -10,11 +10,10 @@ Dieses Hub enthält den MoneyMoney Helper und Cookie-Export-Skripte.
 ## Signiert vs. Eigenrepos
 
 Aktuelle **MoneyMoney Signaturen** liegen unter [`Signed/`](Signed/) und sind
-mit den Website-Downloads abgeglichen (Amazon **2.04**, Bank of America **0.92**,
-Givve **1.00**, Pluxee **1.01**, Presidential **1.09**, Shareview **1.04**).
-Amazon Eigenrepo ist **2.09** (Website **2.04** signiert; Cookie-Import + WAF-Halt).
-Fidelity und MLP Versicherungen folgen mit dem nächsten MoneyMoney-Update
-(Whitelist) — siehe [`Signed/README.md`](Signed/README.md).
+mit den Website-Downloads abgeglichen (Amazon **2.09**, Bank of America **0.93**,
+Fidelity **0.93**, Givve **1.00**, MLP Versicherungen **1.0**, Pluxee **1.01**,
+Presidential **1.10**, Shareview **1.05**). Shareview-Eigenrepo ist **1.06**.
+Details: [`Signed/README.md`](Signed/README.md).
 
 Website-Downloads auf [MoneyMoney Extensions](https://moneymoney.app/extensions/)
 sind die Referenz für veröffentlichte Stände; Abgleich über `Signed/`.
@@ -26,7 +25,7 @@ aus (*MoneyMoney → Einstellungen → Erweiterungen*).
 
 | Erweiterung | Repository | Version | Kurz |
 |-------------|------------|---------|------|
-| [Amazon](https://github.com/rosch100/Amazon-MoneyMoney) | [Amazon-MoneyMoney](https://github.com/rosch100/Amazon-MoneyMoney) | **2.09** (Website **2.04**) | Bestellungen; Cookie-Import / WAF-Halt |
+| [Amazon](https://github.com/rosch100/Amazon-MoneyMoney) | [Amazon-MoneyMoney](https://github.com/rosch100/Amazon-MoneyMoney) | **2.09** | Bestellungen; Cookie-Import / WAF-Halt |
 | [Bank of America](https://github.com/rosch100/Bank-of-America-MoneyMoney) | [Bank-of-America-MoneyMoney](https://github.com/rosch100/Bank-of-America-MoneyMoney) | **0.93 Beta** | Cookie-Import; Kontoauszüge |
 | [Fidelity](https://github.com/rosch100/Fidelity-MoneyMoney) | [Fidelity-MoneyMoney](https://github.com/rosch100/Fidelity-MoneyMoney) | **0.93 Beta** | Cookie-Import |
 | [Givve Prepaid](https://github.com/rosch100/Givve-MoneyMoney) | [Givve-MoneyMoney](https://github.com/rosch100/Givve-MoneyMoney) | **1.00** | Prepaid-Karten, E-Mail/Passwort und E-Mail-Code |

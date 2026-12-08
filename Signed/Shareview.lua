@@ -8,7 +8,7 @@
 --
 
 WebBanking{
-  version     = 1.04,
+  version     = 1.05,
   url         = "https://portfolio.shareview.co.uk",
   services    = {"Shareview"},
   description = "Equiniti Shareview Portfolio - Direct Login (Username + Password + DOB + MFA)"
@@ -347,6 +347,7 @@ function InitializeSession2(protocol, bankCode, step, credentials, interactive)
     local rawUsername = credentials and credentials[1] or ""
     local accountKey = bindShareviewLoginIdentity(rawUsername) or rawUsername
     session.accountKey = accountKey
+    session.holdingsHtmlString = nil
     restoreShareviewConnection(accountKey)
 
     if tryHoldingsWithCurrentSession() then
@@ -702,12 +703,9 @@ function RefreshAccount(account, since)
     error("Shareview: Kontoabruf für unbekanntes Konto nicht möglich.")
   end
 
-  local html = connection:get(CONSTANTS.holdingsUrl)
+  -- Die Anmeldung hat die Holdings-Seite bereits geladen und geprüft (InitializeSession2).
+  local html = session.holdingsHtmlString
   if not html then
-    error("Shareview: Kontoabruf fehlgeschlagen, Holdings-Seite nicht erreichbar.")
-  end
-  session.holdingsHtmlString = html
-  if not isLoggedInPage(html) then
     error("Shareview: Kontoabruf fehlgeschlagen, Holdings-Seite ist nicht authentifiziert.")
   end
   if not html:find("summaryDataItemRow", 1, true) then
@@ -851,4 +849,4 @@ function EndSession()
   end
 end
 
--- SIGNATURE: MCwCFFzhulB5Xr0AiLOy1JfsxEVytmTCAhRSUgPXjZTslcSYZD0Lvuf8GsFgcQ==
+-- SIGNATURE: MC0CFQCC6Pml2cfHyfsRisK9QDAhHtdaUgIUWBTo4Lu0XWazMMn5BgfsSL1zvkI=
