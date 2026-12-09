@@ -8,7 +8,7 @@ Stand: Website-Downloads von [MoneyMoney Extensions](https://moneymoney.app/exte
 
 | Datei hier | Ziel-Repo | Hinweis |
 | --- | --- | --- |
-| `amazon-bestellungen.lua` | Amazon-MoneyMoney | Website **2.09** (signiert) |
+| `amazon-bestellungen.lua` | Amazon-MoneyMoney | Website **2.09** (signiert); Eigenrepo **2.10** |
 | `Bank of America.lua` | Bank-of-America-MoneyMoney | Website **0.93** (signiert) |
 | `Fidelity.lua` | Fidelity-MoneyMoney | Website **0.93** (signiert) |
 | `Givve Prepaid.lua` | Givve-MoneyMoney | 1:1 Website (**1.00**) |
