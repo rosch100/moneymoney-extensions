@@ -84,8 +84,17 @@ def main() -> None:
         "Security-Dateiermittlung muss Git-Fehler propagieren",
     )
     assert_true(
-        "python3 -m pip install bandit==1.9.4" in security,
-        "Bandit muss auf die aktuelle geprüfte Version festgelegt sein",
+        "python3 -m pip install --require-hashes -r .github/requirements-security.txt"
+        in security,
+        "Bandit muss über gehashte requirements-security.txt installiert werden",
+    )
+    requirements_security = (
+        ROOT / ".github/requirements-security.txt"
+    ).read_text(encoding="utf-8")
+    assert_true(
+        "bandit==1.9.4" in requirements_security
+        and "--hash=sha256:" in requirements_security,
+        "requirements-security.txt muss Bandit 1.9.4 mit SHA256-Hashes listen",
     )
     assert_true(
         'git ls-files -z \'*.py\'' in security
@@ -113,6 +122,14 @@ def main() -> None:
         security.count("pull-requests: write") == 1,
         "pull-requests: write darf nur einmal und nur im PR-Job vorkommen",
     )
+
+    gitleaks = (ROOT / ".gitleaks.toml").read_text(encoding="utf-8")
+    assert_true(
+        "f2b9fb99716f43a38b01867a0aeaf687" in gitleaks
+        and "useDefault = true" in gitleaks,
+        ".gitleaks.toml muss den öffentlichen Pluxee-SPA-Key allowlisten",
+    )
+
     print("ALL WORKFLOW SECURITY TESTS PASSED")
 
 

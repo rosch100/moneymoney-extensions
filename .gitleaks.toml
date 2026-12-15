@@ -1,0 +1,14 @@
+# Gitleaks config for moneymoney-extensions (Hub).
+# Extends defaults; only documented public SPA keys are allowlisted.
+
+title = "moneymoney-extensions"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Public Pluxee SPA APIM subscription key (live bundle consumers.pluxee.de; not a private secret)"
+regexTarget = "match"
+regexes = [
+  '''(?i)f2b9fb99716f43a38b01867a0aeaf687''',
+]
