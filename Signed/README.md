@@ -15,4 +15,4 @@ Stand: Website-Downloads von [MoneyMoney Extensions](https://moneymoney.app/exte
 | `MLP Versicherungen.lua` | MLP-Versicherungen-MoneyMoney | Website **1.0** (signiert) |
 | `Pluxee Benefits.lua` | Pluxee-MoneyMoney | 1:1 Website (**1.01**) |
 | `Presidential Bank.lua` | Presidential-Bank-MoneyMoney | Website **1.10** (signiert) |
-| `Shareview.lua` | Shareview-MoneyMoney | Website **1.05** (signiert); Eigenrepo **1.06** |
+| `Shareview.lua` | Shareview-MoneyMoney | Website **1.05** (signiert); Eigenrepo **1.07** |
