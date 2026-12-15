@@ -31,6 +31,7 @@ def main() -> None:
         "codeql.yml",
         "dependency-review.yml",
         "actionlint.yml",
+        "auto-merge.yml",
     )
     for workflow_name in required_workflows:
         assert_true(
