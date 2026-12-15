@@ -13,7 +13,7 @@ Aktuelle **MoneyMoney Signaturen** liegen unter [`Signed/`](Signed/) und sind
 mit den Website-Downloads abgeglichen (Amazon **2.09**, Bank of America **0.93**,
 Fidelity **0.93**, Givve **1.00**, MLP Versicherungen **1.0**, Pluxee **1.01**,
 Presidential **1.10**, Shareview **1.05**). Amazon-Eigenrepo ist **2.10**;
-Shareview-Eigenrepo ist **1.06**.
+Shareview-Eigenrepo ist **1.07**.
 Details: [`Signed/README.md`](Signed/README.md).
 
 Website-Downloads auf [MoneyMoney Extensions](https://moneymoney.app/extensions/)
@@ -33,7 +33,7 @@ aus (*MoneyMoney → Einstellungen → Erweiterungen*).
 | [Pluxee Benefits](https://github.com/rosch100/Pluxee-MoneyMoney) | [Pluxee-MoneyMoney](https://github.com/rosch100/Pluxee-MoneyMoney) | **1.01** | Benefits, E-Mail, Captcha und E-Mail-Code |
 | [MLP Versicherungen](https://github.com/rosch100/MLP-Versicherungen-MoneyMoney) | [MLP-Versicherungen-MoneyMoney](https://github.com/rosch100/MLP-Versicherungen-MoneyMoney) | **1.0** | Kundenportal; Anmeldung mit SecureGo-Freigabe |
 | [Presidential Bank](https://github.com/rosch100/Presidential-Bank-MoneyMoney) | [Presidential-Bank-MoneyMoney](https://github.com/rosch100/Presidential-Bank-MoneyMoney) | **1.10** | Login und MFA; Cookie optional; Kontoauszüge |
-| [Shareview](https://github.com/rosch100/Shareview-MoneyMoney) | [Shareview-MoneyMoney](https://github.com/rosch100/Shareview-MoneyMoney) | **1.06** | Login, Geburtsdatum und MFA; Cookie optional |
+| [Shareview](https://github.com/rosch100/Shareview-MoneyMoney) | [Shareview-MoneyMoney](https://github.com/rosch100/Shareview-MoneyMoney) | **1.07** | Login, Geburtsdatum und MFA; Cookie optional; Dokumente |
 
 **Mehrere Logins:** Dieselbe Erweiterung mehrfach mit unterschiedlichen
 Zugangsdaten anlegen — jeder Bankzugang hat seine eigene Sitzung.
