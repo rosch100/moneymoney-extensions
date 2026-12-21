@@ -26,7 +26,7 @@ Viele Session-Cookies sind für Skripte unsichtbar. Die Erweiterung liest sie
 Die Safari-Erweiterung setzt **macOS 26** (Safari 26) voraus. Ältere Safari-Versionen
 liefern die Cookies der laufenden Sitzung nicht über die Cookie-Schnittstelle.
 
-1. [MoneyMoney Helper 0.9 DMG](https://github.com/rosch100/moneymoney-extensions/releases/tag/v0.9) laden und öffnen
+1. [MoneyMoney Helper 0.9.2 DMG](https://github.com/rosch100/moneymoney-extensions/releases/tag/v0.9.2) laden und öffnen
 2. **MoneyMoney Helper.app** nach Programme ziehen und einmal starten
 3. Safari → **Einstellungen → Erweiterungen** → MoneyMoney Helper aktivieren
 4. Auf der Bank-/Amazon-Seite Website-Zugriff erlauben (Toolbar)
