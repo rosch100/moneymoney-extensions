@@ -12,8 +12,11 @@ Dieses Hub enthält den MoneyMoney Helper und Cookie-Export-Skripte.
 Aktuelle **MoneyMoney Signaturen** liegen unter [`Signed/`](Signed/) und sind
 mit den Website-Downloads abgeglichen (Amazon **2.09**, Bank of America **0.93**,
 Fidelity **0.93**, Givve **1.00**, MLP Versicherungen **1.0**, Pluxee **1.01**,
-Presidential **1.10**, Shareview **1.05**). Amazon-Eigenrepo ist **2.10**;
-Shareview-Eigenrepo ist **1.07**.
+Presidential **1.10**, Shareview **1.05**). Die Eigenrepos sind neuer oder
+inhaltlich abweichend: Amazon **2.18**, Bank of America **0.94**, Fidelity
+**0.93**, Presidential Bank **1.10**, Shareview **1.07**. Givve und Pluxee
+stimmen mit der Website überein; MLP ist inhaltlich gleich, die Repo-Datei
+trägt aber keine Signaturzeile.
 Details: [`Signed/README.md`](Signed/README.md).
 
 Website-Downloads auf [MoneyMoney Extensions](https://moneymoney.app/extensions/)
@@ -26,9 +29,9 @@ aus (*MoneyMoney → Einstellungen → Erweiterungen*).
 
 | Erweiterung | Repository | Version | Kurz |
 |-------------|------------|---------|------|
-| [Amazon](https://github.com/rosch100/Amazon-MoneyMoney) | [Amazon-MoneyMoney](https://github.com/rosch100/Amazon-MoneyMoney) | **2.10** | Bestellungen; Cookie-Import / WAF-Halt |
-| [Bank of America](https://github.com/rosch100/Bank-of-America-MoneyMoney) | [Bank-of-America-MoneyMoney](https://github.com/rosch100/Bank-of-America-MoneyMoney) | **0.93 Beta** | Cookie-Import; Kontoauszüge |
-| [Fidelity](https://github.com/rosch100/Fidelity-MoneyMoney) | [Fidelity-MoneyMoney](https://github.com/rosch100/Fidelity-MoneyMoney) | **0.93 Beta** | Cookie-Import |
+| [Amazon](https://github.com/rosch100/Amazon-MoneyMoney) | [Amazon-MoneyMoney](https://github.com/rosch100/Amazon-MoneyMoney) | **2.18** | Bestellungen; Rechnungen; Cookie-Import / WAF-Halt |
+| [Bank of America](https://github.com/rosch100/Bank-of-America-MoneyMoney) | [Bank-of-America-MoneyMoney](https://github.com/rosch100/Bank-of-America-MoneyMoney) | **0.94 Beta** | Cookie-Import; Kontoauszüge |
+| [Fidelity](https://github.com/rosch100/Fidelity-MoneyMoney) | [Fidelity-MoneyMoney](https://github.com/rosch100/Fidelity-MoneyMoney) | **0.93 Beta** | Cookie-Import; Positionen, Umsätze, Kontoauszüge |
 | [Givve Prepaid](https://github.com/rosch100/Givve-MoneyMoney) | [Givve-MoneyMoney](https://github.com/rosch100/Givve-MoneyMoney) | **1.00** | Prepaid-Karten, E-Mail/Passwort und E-Mail-Code |
 | [Pluxee Benefits](https://github.com/rosch100/Pluxee-MoneyMoney) | [Pluxee-MoneyMoney](https://github.com/rosch100/Pluxee-MoneyMoney) | **1.01** | Benefits, E-Mail, Captcha und E-Mail-Code |
 | [MLP Versicherungen](https://github.com/rosch100/MLP-Versicherungen-MoneyMoney) | [MLP-Versicherungen-MoneyMoney](https://github.com/rosch100/MLP-Versicherungen-MoneyMoney) | **1.0** | Kundenportal; Anmeldung mit SecureGo-Freigabe |
