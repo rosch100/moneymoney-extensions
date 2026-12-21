@@ -10,9 +10,9 @@ Stand: Website-Downloads von [MoneyMoney Extensions](https://moneymoney.app/exte
 | --- | --- | --- |
 | `amazon-bestellungen.lua` | Amazon-MoneyMoney | Website **2.09** (signiert); Eigenrepo **2.18** (unsigniert) |
 | `Bank of America.lua` | Bank-of-America-MoneyMoney | Website **0.93** (signiert); Eigenrepo **0.94** (unsigniert) |
-| `Fidelity.lua` | Fidelity-MoneyMoney | Website **0.93** (signiert); Eigenrepo **0.93** (unsigniert, neuerer Code) |
+| `Fidelity.lua` | Fidelity-MoneyMoney | Website **0.93** (signiert); Eigenrepo **0.94** (unsigniert) |
 | `Givve Prepaid.lua` | Givve-MoneyMoney | 1:1 Website (**1.00**) |
 | `MLP Versicherungen.lua` | MLP-Versicherungen-MoneyMoney | Website **1.0** (signiert); Eigenrepo inhaltlich gleich, ohne Signaturzeile |
 | `Pluxee Benefits.lua` | Pluxee-MoneyMoney | 1:1 Website (**1.01**) |
-| `Presidential Bank.lua` | Presidential-Bank-MoneyMoney | Website **1.10** (signiert); Eigenrepo **1.10** (unsigniert, neuerer Code) |
+| `Presidential Bank.lua` | Presidential-Bank-MoneyMoney | Website **1.10** (signiert); Eigenrepo **1.11** (unsigniert) |
 | `Shareview.lua` | Shareview-MoneyMoney | Website **1.05** (signiert); Eigenrepo **1.07** (unsigniert) |
