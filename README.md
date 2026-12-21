@@ -53,7 +53,7 @@ Versicherungsverträge im Kundenportal.
 
 Details stehen in der README des jeweiligen Plugins.
 
-## Cookie-Import (Beta-Erweiterungen)
+## Cookie-Import
 
 Passwortfeld in MoneyMoney:
 

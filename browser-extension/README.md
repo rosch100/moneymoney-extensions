@@ -61,7 +61,7 @@ Fehlt ein Cookie, wird der Export nicht blockiert; das Popup nennt die fehlenden
 Namen nur als Hinweis.
 
 Gemeinsamer Ablauf und HAR-Alternative:
-[Hub — Cookie-Import](https://github.com/rosch100/moneymoney-extensions#cookie-import-beta-extensions).
+[Hub — Cookie-Import](https://github.com/rosch100/moneymoney-extensions#cookie-import).
 
 Entwicklung und Tests: [Hub — Entwicklung](https://github.com/rosch100/moneymoney-extensions#entwicklung-hub).
 
