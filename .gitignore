@@ -40,3 +40,6 @@ safari-extension/**/xcuserdata/
 # Lua-Scratch im Root
 /*.lua
 !/tests/*.lua
+
+# Cursor lokal (MCP-Konfiguration, nicht ins Repo)
+/.cursor/
