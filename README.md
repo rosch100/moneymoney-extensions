@@ -89,7 +89,7 @@ oder per HAR (siehe unten).
 | Fidelity | `python3 scripts/extract-fidelity-cookies.py export.har` | `_abck`, `bm_sz`, `ATC`, `ET`, … |
 | Presidential Bank | `python3 scripts/extract-presidential-cookies.py export.har` | `SESSION_TOKEN`, `rftoken` |
 | Shareview | `python3 scripts/extract-shareview-cookies.py export.har` | `FedAuth` |
-| Amazon.de | Helper (empfohlen) oder DevTools → Cookies | `session-id`, `at-acbde` / `at-main` |
+| Amazon.de | Helper (empfohlen) oder DevTools → Cookies | `session-id`, `at-acbde` / `at-main` bzw. `sess-at-acbde` / `sess-at-main` |
 
 ### 3. Tampermonkey (optional)
 
